@@ -91,7 +91,7 @@ const handleNavClick = function (event) {
           <li class="item flex flex-row w-fit hover:text-gray-700">
             <router-link
               class="flex flex-row gap-3 text-lg items-center"
-              to=""
+              to="/productos"
             >
               <svg viewBox="0 0 24 24" class="h-6 hidden sm:block">
                 <path
